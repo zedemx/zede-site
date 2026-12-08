@@ -3,14 +3,15 @@
         @keyframes zede-fade-out { to { opacity: 0; } }
         @keyframes zede-fade-in { from { opacity: 0; } }
         html[data-zede-shared-photo="active"] img[id^="zede-space-"][id$="-hero"] { opacity: 0; }
-        [role="button"] { transition: filter 130ms ease, box-shadow 130ms ease; }
+        [role="button"] { transition: filter 130ms ease, box-shadow 130ms ease, transform 120ms ease; }
+        [role="tab"] { transition: border-color 160ms ease, transform 120ms ease; }
         @media (hover: hover) and (pointer: fine) {
           [role="button"]:not([aria-disabled="true"]):hover { filter: brightness(.95); }
         }
         [role="button"]:not([aria-disabled="true"]):active { filter: brightness(.84); }
         [role="button"]:focus-visible { outline: 3px solid #C5B070; outline-offset: 3px; }
         @media (prefers-reduced-motion: reduce) {
-          [role="button"] { transition: none; }
+          [role="button"], [role="tab"] { transition: none; }
           html[data-zede-shared-photo="active"] img[id^="zede-space-"][id$="-hero"] { opacity: 1; }
         }
       </style><style id="expo-reset">#root,body,html{height:100%}body{overflow:hidden}#root{display:flex}</style><style id="react-native-stylesheet">[stylesheet-group="0"]{}
@@ -506,6 +507,7 @@ input::-webkit-search-cancel-button,input::-webkit-search-decoration,input::-web
 .r-1pyumt5{background-color:rgba(197,176,112,0.12);}
 .r-1pz39u2{align-self:stretch;}
 .r-1q142lx{flex-shrink:0;}
+.r-1q71gxq{border-bottom-color:rgba(197,176,112,1.00);}
 .r-1q8c80s{height:190px;}
 .r-1qb0kkm{background-color:rgba(67,102,82,0.09);}
 .r-1qd0xha{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;}
@@ -540,6 +542,7 @@ input::-webkit-search-cancel-button,input::-webkit-search-decoration,input::-web
 .r-1tl9yi8{height:17px;}
 .r-1tmngid{color:rgba(97,117,104,1.00);}
 .r-1tor7q6{color:rgba(155,61,53,1.00);}
+.r-1tz89ab{border-bottom-color:rgba(226,231,227,1.00);}
 .r-1ua0l07{font-family:var(--font-mono);}
 .r-1uacjwt{top:50px;}
 .r-1udbk01{text-overflow:ellipsis;}
@@ -751,6 +754,7 @@ input::-webkit-search-cancel-button,input::-webkit-search-decoration,input::-web
 .r-fmwxhk{color:rgba(216,229,220,1.00);}
 .r-foe95m{letter-spacing:-0.4px;}
 .r-fvmwq8{color:rgba(175,199,183,1.00);}
+.r-fxxt2n{line-height:15px;}
 .r-g3mlsw{animation-name:r-t2lo5v;}
 .r-gaci75{width:62px;}
 .r-gbicac{color:rgba(182,135,18,1.00);}
@@ -788,6 +792,7 @@ input::-webkit-search-cancel-button,input::-webkit-search-decoration,input::-web
 .r-jwtp67{color:rgba(101,120,108,1.00);}
 .r-k200y{align-self:flex-start;}
 .r-k6jc1c{min-width:42px;}
+.r-kc8jnq{margin-top:6px;}
 .r-kemksi{background-color:rgba(0,0,0,1.00);}
 .r-kgusq2{line-height:52px;}
 .r-kizejy{color:rgba(155,161,166,1.00);}
@@ -837,6 +842,7 @@ input::-webkit-search-cancel-button,input::-webkit-search-decoration,input::-web
 .r-ojf8lh{gap:6px;}
 .r-orgf3d{opacity:0;}
 .r-oszrgx{background-color:rgba(227,233,226,1.00);}
+.r-oucylx{border-bottom-color:rgba(0,0,0,0.00);}
 .r-ovu0ai{font-weight:900;}
 .r-oyptcs{width:330px;}
 .r-p3mkyv{width:78%;}
@@ -845,6 +851,7 @@ input::-webkit-search-cancel-button,input::-webkit-search-decoration,input::-web
 .r-pc129r{min-height:310px;}
 .r-pdyna1{background-color:rgba(232,235,221,1.00);}
 .r-peo1c{min-height:44px;}
+.r-pezta{z-index:5;}
 .r-px27kr{transform:scale(0.94);}
 .r-q412{right:-35px;}
 .r-q4m81j{text-align:center;}
@@ -884,7 +891,6 @@ input::-webkit-search-cancel-button,input::-webkit-search-decoration,input::-web
 .r-t1o1do{font-family:ZedeBody;}
 .r-t3h0cv{min-width:145px;}
 .r-t4w6jl{min-width:72px;}
-.r-tabhr1{border-bottom-color:rgba(221,227,223,1.00);}
 .r-tbmifm{height:12px;}
 .r-tceitz{left:16px;}
 .r-tfonr9{background-color:rgba(232,237,233,1.00);}
@@ -968,5 +974,5 @@ input::-webkit-search-cancel-button,input::-webkit-search-decoration,input::-web
 @font-face{font-family:"ZedeBody";src:url("/assets/assets/fonts/LiberationSans-Regular.bd513477436f5753bbe770da1ca1544c.ttf");font-display:auto}
 @font-face{font-family:"ZedeBodyBold";src:url("/assets/assets/fonts/LiberationSans-Bold.57eb9d52d67be8eaf09bcb713626e6f9.ttf");font-display:auto}</style><link rel="preload" href="/assets/assets/fonts/CreatoDisplay-ExtraBold.ba336b6f36f70ff12a17004d9b38dfd4.otf" as="font" crossorigin="" /><link rel="preload" href="/assets/assets/fonts/CreatoDisplay-Bold.f03df4988bbdf0c92e7e48bf91fb1c19.otf" as="font" crossorigin="" /><link rel="preload" href="/assets/assets/fonts/LiberationSans-Regular.bd513477436f5753bbe770da1ca1544c.ttf" as="font" crossorigin="" /><link rel="preload" href="/assets/assets/fonts/LiberationSans-Bold.57eb9d52d67be8eaf09bcb713626e6f9.ttf" as="font" crossorigin="" /><link rel="icon" href="/favicon.ico"/><script type="module">globalThis.__EXPO_ROUTER_HYDRATE__=true;</script><link rel="preload" href="/_expo/static/css/leaflet-df687fead8c4838a4e6b8bcb2f176a0e.css" as="style">
 <link rel="stylesheet" href="/_expo/static/css/leaflet-df687fead8c4838a4e6b8bcb2f176a0e.css"><link rel="preload" href="/_expo/static/css/global-accaa29d127e2e7bbd8c17dcd3c63451.css" as="style">
-<link rel="stylesheet" href="/_expo/static/css/global-accaa29d127e2e7bbd8c17dcd3c63451.css"></head><body><div id="root"><div class="css-g5y9jx r-13awgt0"><!--$--><div class="css-g5y9jx" style="flex:1;opacity:1"><div style="position:absolute;left:0;right:0;top:0;bottom:0;pointer-events:none;visibility:hidden"></div><div class="css-g5y9jx r-13awgt0"><div class="css-g5y9jx r-13awgt0 r-1p0dtai r-1d2f490 r-u8s1d r-zchlnj r-ipm5af" style="background-color:rgba(242,242,242,1.00);display:flex"><div class="css-g5y9jx r-13awgt0"><div class="css-g5y9jx r-13awgt0"><!--$--><div class="css-g5y9jx r-13awgt0 r-14lw9ot" style="padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px"><div class="css-g5y9jx" style="flex:1;min-height:0px"><div class="css-g5y9jx r-150rngu r-eqz5dr r-16y2uox r-1wbh5a2 r-11yh6sk r-1rnoaur r-agouwx"><div class="css-g5y9jx r-150rngu r-eqz5dr r-16y2uox r-1wbh5a2 r-11yh6sk r-1rnoaur r-agouwx"><div class="css-g5y9jx r-1kihuf0 r-16y2uox r-d23pfw r-1uwte3a r-13qz1uu r-1cmrou9 r-q90dru"><button role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-k200y r-1777fci r-1pl7oy7 r-n7gxbd" type="button"><div dir="auto" class="css-146c3p1 r-10kk1k2 r-ubezar r-1kfrs79" style="font-family:ZedeBodyBold">‹ Volver</div></button><div role="progressbar" aria-valuemax="1" aria-valuemin="0" class="css-g5y9jx r-1awozwy r-1777fci"><div class="css-g5y9jx r-z80fyv r-19wmn03 r-17bb2tj r-1muvv40 r-1yef0xd r-1ldzwu0"><svg height="100%" viewBox="0 0 32 32" width="100%"><circle cx="16" cy="16" fill="none" r="14" stroke-width="4" style="stroke:#163D2A;opacity:0.2"></circle><circle cx="16" cy="16" fill="none" r="14" stroke-width="4" style="stroke:#163D2A;stroke-dasharray:80;stroke-dashoffset:60"></circle></svg></div></div></div></div></div></div></div><!--/$--></div></div></div></div></div><!--/$--></div></div><script src="/_expo/static/js/web/entry-41d3b061a4bff9e5d22eb911d9674fb1.js" defer></script>
+<link rel="stylesheet" href="/_expo/static/css/global-accaa29d127e2e7bbd8c17dcd3c63451.css"></head><body><div id="root"><div class="css-g5y9jx r-13awgt0"><!--$--><div class="css-g5y9jx" style="flex:1;opacity:1"><div style="position:absolute;left:0;right:0;top:0;bottom:0;pointer-events:none;visibility:hidden"></div><div class="css-g5y9jx r-13awgt0"><div class="css-g5y9jx r-13awgt0 r-1p0dtai r-1d2f490 r-u8s1d r-zchlnj r-ipm5af" style="background-color:rgba(242,242,242,1.00);display:flex"><div class="css-g5y9jx r-13awgt0"><div class="css-g5y9jx r-13awgt0"><!--$--><div class="css-g5y9jx r-13awgt0 r-14lw9ot" style="padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px"><div class="css-g5y9jx" style="flex:1;min-height:0px"><div class="css-g5y9jx r-150rngu r-eqz5dr r-16y2uox r-1wbh5a2 r-11yh6sk r-1rnoaur r-agouwx"><div class="css-g5y9jx r-150rngu r-eqz5dr r-16y2uox r-1wbh5a2 r-11yh6sk r-1rnoaur r-agouwx"><div class="css-g5y9jx r-1kihuf0 r-16y2uox r-d23pfw r-1uwte3a r-13qz1uu r-1cmrou9 r-q90dru"><button role="button" tabindex="0" class="css-g5y9jx r-1loqt21 r-1otgn73 r-k200y r-1777fci r-1pl7oy7 r-n7gxbd" type="button"><div dir="auto" class="css-146c3p1 r-10kk1k2 r-ubezar r-1kfrs79" style="font-family:ZedeBodyBold">‹ Volver</div></button><div class="css-g5y9jx" style="gap:22px"><div class="css-g5y9jx r-uaa2di" style="min-height:78px"><h1 dir="auto" role="heading" class="css-146c3p1 r-9ftoqo r-1ra0lkn r-1vr29t4 r-bi8t5n r-zj17g9" style="font-family:ZedeTitle">Cargando espacio…</h1><div dir="auto" class="css-146c3p1 r-s6b8rk r-1wbh5a2 r-ubezar r-7ptqe7" style="font-family:ZedeBody">Preparando fotos y detalles</div></div><div class="css-g5y9jx r-6e6zsi r-50pt24 r-1mnahxq r-bnwqim"><div class="css-g5y9jx r-6e6zsi r-17gur6a r-erd55g r-1awozwy r-1777fci" style="width:0px"></div></div><div class="css-g5y9jx" style="min-height:90px;background-color:rgba(242,246,242,1.00);border-top-left-radius:16px;border-top-right-radius:16px;border-bottom-right-radius:16px;border-bottom-left-radius:16px"></div><div aria-label="Cargando espacio" role="progressbar" aria-valuemax="1" aria-valuemin="0" class="css-g5y9jx r-1awozwy r-1777fci"><div class="css-g5y9jx r-z80fyv r-19wmn03 r-17bb2tj r-1muvv40 r-1yef0xd r-1ldzwu0"><svg height="100%" viewBox="0 0 32 32" width="100%"><circle cx="16" cy="16" fill="none" r="14" stroke-width="4" style="stroke:#163D2A;opacity:0.2"></circle><circle cx="16" cy="16" fill="none" r="14" stroke-width="4" style="stroke:#163D2A;stroke-dasharray:80;stroke-dashoffset:60"></circle></svg></div></div></div></div></div></div></div></div><!--/$--></div></div></div></div></div><!--/$--></div></div><script src="/_expo/static/js/web/entry-4b8f1ba781b9707156887c24a46168ef.js" defer></script>
 </body></html>
