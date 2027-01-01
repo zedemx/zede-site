@@ -2,6 +2,8 @@ User-agent: *
 Allow: /
 
 Disallow: /admin-revisiones
+Disallow: /admin-cancelaciones
+Disallow: /admin-reportes
 Disallow: /anfitrion
 Disallow: /calendario
 Disallow: /chat
@@ -9,6 +11,7 @@ Disallow: /confirmar-correo
 Disallow: /consultas
 Disallow: /eliminar-cuenta
 Disallow: /espacio
+Disallow: /evento
 Disallow: /informacion-fiscal
 Disallow: /notificaciones
 Disallow: /perfil
@@ -17,5 +20,7 @@ Disallow: /reservaciones
 Disallow: /reservar
 Disallow: /restablecer-contrasena
 Disallow: /seguridad-admin
+Disallow: /soporte-evento
+Disallow: /soporte-zede
 
 Sitemap: https://zede.com.mx/sitemap.xml
